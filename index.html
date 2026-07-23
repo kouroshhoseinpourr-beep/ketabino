@@ -1,0 +1,256 @@
+<!doctype html>
+<html lang="fa" dir="rtl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="description" content="کتابینو؛ فروشگاه آنلاین کتاب با طراحی مدرن، جست‌وجوی سریع و سبد خرید">
+  <title>کتابینو | فروشگاه مدرن کتاب</title>
+  <style>
+:root{
+  --ink:#15152b;--ink-2:#232343;--paper:#f6f1e8;--cream:#fffaf1;--white:#fff;
+  --purple:#7064ff;--violet:#5649eb;--coral:#ff6b4a;--lime:#d8ff65;--cyan:#89e7de;
+  --muted:#6f6e7b;--line:rgba(21,21,43,.12);--shadow:0 28px 80px rgba(30,27,65,.14);
+  --r-lg:36px;--r-md:24px;--r-sm:16px;
+}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;font-family:"Vazirmatn",Tahoma,sans-serif;background:var(--paper);color:var(--ink);line-height:1.75;overflow-x:hidden}body.locked{overflow:hidden}a{text-decoration:none;color:inherit}button,input{font:inherit}button{cursor:pointer}svg{fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}.container{width:min(1240px,calc(100% - 48px));margin-inline:auto}
+.topbar{background:var(--ink);color:#d9d7e7;font-size:12px}.topbar-inner{min-height:36px;display:flex;justify-content:space-between;align-items:center}.topbar p{margin:0}.topbar p span{color:var(--lime);font-weight:800}.topbar-links{display:flex;gap:22px;color:#bcb9cd}
+.site-header{position:sticky;top:0;z-index:40;background:rgba(246,241,232,.86);backdrop-filter:blur(18px);border-bottom:1px solid rgba(21,21,43,.08)}.header-inner{height:84px;display:flex;align-items:center;justify-content:space-between;gap:24px}.brand{display:inline-flex;align-items:center;gap:11px;min-width:max-content}.brand-symbol{width:44px;height:44px;border-radius:14px;background:var(--purple);display:flex;gap:3px;padding:11px 9px;align-items:flex-end;box-shadow:0 9px 24px rgba(112,100,255,.3)}.brand-symbol i{display:block;width:7px;background:white;border-radius:2px 2px 1px 1px}.brand-symbol i:nth-child(1){height:19px}.brand-symbol i:nth-child(2){height:25px}.brand-symbol i:nth-child(3){height:15px}.brand-copy{display:flex;flex-direction:column;line-height:1.1}.brand-copy b{font-size:20px;font-weight:900}.brand-copy small{font-size:9px;color:var(--muted);margin-top:5px;letter-spacing:.03em}.main-nav{display:flex;align-items:center;gap:8px;background:rgba(255,255,255,.64);border:1px solid rgba(21,21,43,.08);padding:6px;border-radius:999px}.main-nav a{padding:8px 15px;border-radius:999px;font-size:13px;color:#535264;transition:.2s}.main-nav a:hover,.main-nav a.active{background:var(--ink);color:white}.header-actions{display:flex;align-items:center;gap:8px}.round-btn,.menu-toggle{width:42px;height:42px;border:1px solid var(--line);background:rgba(255,255,255,.72);border-radius:50%;display:grid;place-items:center;color:var(--ink)}.round-btn svg{width:19px}.cart-pill{height:46px;border:none;background:var(--ink);color:white;border-radius:999px;display:flex;align-items:center;gap:9px;padding:0 8px 0 17px;font-size:12px;font-weight:700}.cart-pill b{min-width:29px;height:29px;border-radius:50%;display:grid;place-items:center;background:var(--lime);color:var(--ink)}.cart-icon{display:grid;place-items:center}.cart-icon svg{width:18px}.menu-toggle{display:none;padding:10px}.menu-toggle span{display:block;width:20px;height:2px;background:currentColor;margin:2px 0}
+.hero{position:relative;padding:58px 0 36px;min-height:770px;overflow:hidden}.hero::before{content:"";position:absolute;inset:0;background:radial-gradient(circle at 8% 15%,rgba(216,255,101,.22),transparent 25%),radial-gradient(circle at 92% 18%,rgba(112,100,255,.18),transparent 26%);pointer-events:none}.hero-grid{display:grid;grid-template-columns:.93fr 1.07fr;gap:70px;align-items:center;position:relative;z-index:2}.hero-copy{padding:44px 0}.hero-kicker{display:inline-flex;align-items:center;gap:10px;margin-bottom:24px;font-size:12px}.hero-kicker span{background:var(--lime);padding:7px 12px;border-radius:999px;font-weight:800}.hero-kicker b{font-weight:600;color:var(--muted)}.hero h1{font-size:clamp(54px,6.5vw,91px);line-height:1.05;letter-spacing:-4.5px;margin:0 0 24px;font-weight:900}.hero h1 em{font-style:normal;color:var(--purple);position:relative}.hero h1 em::after{content:"";position:absolute;right:0;left:5%;bottom:2px;height:10px;border-radius:50%;border-bottom:4px solid var(--coral);transform:rotate(-1.2deg)}.hero-copy>p{font-size:16px;color:var(--muted);max-width:590px;margin:0 0 30px}.hero-search{width:min(100%,590px);height:64px;background:white;border-radius:18px;padding:7px 8px 7px 15px;display:flex;align-items:center;gap:11px;box-shadow:0 15px 45px rgba(33,30,71,.11);border:1px solid rgba(21,21,43,.07)}.hero-search svg{width:22px;color:#92909d;margin-right:5px}.hero-search input{flex:1;border:0;outline:0;background:transparent;min-width:0;color:var(--ink)}.hero-search button{border:0;background:var(--purple);color:#fff;height:48px;border-radius:13px;padding:0 24px;font-weight:800}.hero-meta{display:flex;align-items:center;gap:13px;margin-top:24px}.hero-meta p{margin:0;font-size:12px;color:var(--muted)}.hero-meta p b{color:var(--ink)}.avatar-stack{display:flex;direction:ltr}.avatar-stack span{width:31px;height:31px;margin-left:-8px;border:3px solid var(--paper);border-radius:50%;display:grid;place-items:center;background:var(--ink);color:#fff;font-size:10px}.avatar-stack span:nth-child(2){background:var(--coral)}.avatar-stack span:nth-child(3){background:var(--purple)}.avatar-stack span:nth-child(4){background:var(--lime);color:var(--ink);font-weight:900}
+.hero-showcase{position:relative;min-height:590px;background:var(--ink);border-radius:52px;overflow:hidden;box-shadow:var(--shadow);isolation:isolate}.hero-showcase::before{content:"";position:absolute;width:480px;height:480px;border-radius:50%;background:var(--purple);right:-170px;top:-180px;filter:blur(4px);opacity:.95}.hero-showcase::after{content:"";position:absolute;width:310px;height:310px;border-radius:50%;background:var(--lime);left:-150px;bottom:-155px}.showcase-label{position:absolute;right:30px;top:28px;z-index:6;display:flex;align-items:center;gap:11px;color:white}.showcase-label span{width:34px;height:34px;border-radius:50%;display:grid;place-items:center;border:1px solid rgba(255,255,255,.28);font-size:10px}.showcase-label b{font-size:12px}.showcase-orbit{position:absolute;border:1px solid rgba(255,255,255,.15);border-radius:50%;z-index:1}.orbit-one{width:510px;height:510px;left:50%;top:50%;transform:translate(-50%,-46%)}.orbit-two{width:380px;height:380px;left:50%;top:50%;transform:translate(-50%,-46%)}.hero-book{position:absolute;width:236px;height:360px;border-radius:7px 25px 25px 7px;padding:34px 29px;display:flex;flex-direction:column;box-shadow:-22px 32px 60px rgba(0,0,0,.35);z-index:3;transform-origin:center bottom;overflow:hidden}.hero-book::after{content:"";position:absolute;right:10px;top:0;bottom:0;width:3px;background:rgba(255,255,255,.25)}.hero-book small{letter-spacing:.18em;font-size:8px}.hero-book strong{font-size:31px;line-height:1.38;margin-top:48px}.hero-book span{margin-top:auto;font-size:10px;opacity:.7}.hero-book-back{left:84px;top:142px;background:var(--coral);color:#fff;transform:rotate(-13deg)}.hero-book-front{right:110px;top:105px;background:var(--cream);color:var(--ink);transform:rotate(7deg);z-index:4}.cover-line{position:absolute;width:150px;height:150px;border:18px solid rgba(255,255,255,.2);border-radius:50%;left:-62px;bottom:42px}.cover-star{position:absolute;left:30px;bottom:42px;font-size:58px;color:var(--purple)}.floating-card{position:absolute;z-index:8;background:rgba(255,255,255,.93);backdrop-filter:blur(10px);box-shadow:0 15px 40px rgba(0,0,0,.19);border-radius:17px;padding:13px 16px;display:flex}.floating-rating{left:24px;top:34px;flex-direction:column}.floating-rating b{font-size:22px}.floating-rating span{color:#e8a728;font-size:10px;letter-spacing:1px}.floating-rating small{color:var(--muted);font-size:9px}.floating-price{right:26px;bottom:76px;align-items:end;gap:4px;flex-wrap:wrap;width:132px}.floating-price small{width:100%;font-size:9px;color:var(--muted)}.floating-price b{font-size:18px}.floating-price span{font-size:9px}.floating-buy{position:absolute;bottom:25px;left:27px;color:white;z-index:7;display:flex;align-items:center;gap:11px;font-size:12px}.floating-buy b{width:32px;height:32px;border-radius:50%;display:grid;place-items:center;background:var(--lime);color:var(--ink)}.trust-row{position:relative;z-index:2;margin-top:34px;border-top:1px solid var(--line);border-bottom:1px solid var(--line);min-height:58px;display:flex;align-items:center;justify-content:center;gap:22px;font-size:11px;color:var(--muted)}.trust-row i{width:5px;height:5px;background:var(--purple);border-radius:50%}
+.category-section{padding:105px 0 88px}.section-head{margin-bottom:40px}.split-head{display:grid;grid-template-columns:1fr .65fr;align-items:end;gap:50px}.overline{display:inline-block;color:var(--purple);font-size:12px;font-weight:900;letter-spacing:.02em;margin-bottom:7px}.overline.light{color:var(--lime)}.section-head h2{font-size:clamp(34px,4vw,54px);letter-spacing:-2px;line-height:1.2;margin:0}.split-head p{color:var(--muted);margin:0 0 6px}.category-grid{display:grid;grid-template-columns:repeat(6,1fr);gap:13px}.category-card{position:relative;min-height:184px;border-radius:25px;background:white;border:1px solid rgba(21,21,43,.08);padding:22px;overflow:hidden;cursor:pointer;transition:.28s}.category-card::after{content:"";position:absolute;width:90px;height:90px;border-radius:50%;left:-30px;bottom:-35px;background:var(--cat-color);opacity:.18}.category-card:hover{transform:translateY(-8px);box-shadow:0 20px 45px rgba(27,24,63,.10)}.category-card:hover .category-arrow{transform:translateX(-4px)}.category-top{display:flex;justify-content:space-between;align-items:center}.category-icon{width:42px;height:42px;border-radius:13px;display:grid;place-items:center;background:var(--cat-color);font-weight:900}.category-arrow{font-size:22px;transition:.2s}.category-card h3{font-size:16px;margin:27px 0 4px}.category-card span{font-size:11px;color:var(--muted)}
+.books-section{padding:100px 0;background:#e9e4ff;position:relative;overflow:hidden}.books-section::before{content:"";position:absolute;width:350px;height:350px;border-radius:50%;background:rgba(216,255,101,.35);right:-190px;top:50px;filter:blur(5px)}.books-head{display:flex;justify-content:space-between;align-items:end;gap:30px;position:relative}.filter-chips{display:flex;gap:7px;flex-wrap:wrap}.filter-chips button{border:1px solid rgba(21,21,43,.14);background:rgba(255,255,255,.5);padding:9px 15px;border-radius:999px;color:#5c5a70;font-size:12px}.filter-chips button.active{background:var(--ink);border-color:var(--ink);color:#fff}.books-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:18px;position:relative}.book-card{background:rgba(255,255,255,.86);border:1px solid rgba(255,255,255,.9);border-radius:28px;padding:12px;transition:.3s;box-shadow:0 9px 25px rgba(48,42,95,.06)}.book-card:hover{transform:translateY(-9px);box-shadow:0 28px 60px rgba(48,42,95,.16)}.book-cover-wrap{aspect-ratio:1/1.13;border-radius:21px;display:grid;place-items:center;position:relative;overflow:hidden;background:var(--cover-soft)}.book-cover-wrap::before{content:"";position:absolute;width:140px;height:140px;border-radius:50%;background:var(--cover-accent);opacity:.22;right:-50px;top:-30px}.book-cover{width:66%;height:80%;border-radius:5px 17px 17px 5px;background:var(--cover-bg);color:var(--cover-color);padding:23px 18px;display:flex;flex-direction:column;position:relative;box-shadow:-12px 18px 30px rgba(25,24,47,.24);transform:rotate(-3deg);overflow:hidden}.book-cover::after{content:"";position:absolute;right:7px;top:0;bottom:0;width:3px;background:rgba(255,255,255,.22)}.book-cover .cover-deco{position:absolute;left:-20px;bottom:-22px;width:115px;height:115px;border:14px solid var(--cover-accent);border-radius:50%;opacity:.55}.book-cover small{font-size:7px;letter-spacing:.12em;opacity:.7}.book-cover strong{font-size:21px;line-height:1.45;margin-top:29px;position:relative;z-index:1}.book-cover em{font-style:normal;font-size:9px;margin-top:auto;opacity:.75}.discount-badge{position:absolute;right:12px;top:12px;z-index:3;background:var(--coral);color:white;border-radius:999px;padding:5px 9px;font-size:9px;font-weight:900}.favorite-btn{position:absolute;left:12px;top:12px;z-index:3;width:34px;height:34px;border:0;border-radius:50%;background:rgba(255,255,255,.9);font-size:17px;color:var(--ink)}.favorite-btn.active{color:#e84949}.book-info{padding:15px 5px 5px}.book-info h3{margin:0;font-size:16px;white-space:nowrap;text-overflow:ellipsis;overflow:hidden}.book-author{margin:4px 0 10px;color:var(--muted);font-size:11px}.book-meta{display:flex;align-items:center;justify-content:space-between;border-top:1px solid var(--line);padding-top:12px}.rating{font-size:10px;color:#d78e15}.price{display:flex;flex-direction:column}.price del{font-size:9px;color:#a2a0ad}.price strong{font-size:13px}.price-row{display:flex;align-items:end;justify-content:space-between;margin-top:10px}.add-cart{width:41px;height:41px;border:0;border-radius:14px;background:var(--ink);color:#fff;font-size:20px;transition:.2s}.add-cart:hover{background:var(--purple);transform:rotate(-8deg)}.empty-state{text-align:center;padding:50px}.center-action{text-align:center;margin-top:38px}.outline-link{display:inline-flex;align-items:center;gap:12px;border:1px solid rgba(21,21,43,.22);padding:12px 19px;border-radius:999px;font-size:12px;font-weight:800}.outline-link span{font-size:18px}
+.editorial-section{padding:112px 0;background:var(--paper)}.editorial-card{min-height:560px;background:#243c72;color:white;border-radius:42px;display:grid;grid-template-columns:.9fr 1.1fr;overflow:hidden;position:relative;box-shadow:var(--shadow)}.editorial-copy{padding:68px 65px;position:relative;z-index:3}.editorial-copy h2{font-size:clamp(46px,5vw,70px);line-height:1.14;letter-spacing:-3px;margin:8px 0 20px}.editorial-copy p{color:#c9d3eb;max-width:480px}.editorial-details{display:flex;gap:28px;margin:28px 0}.editorial-details span{font-size:11px;color:#cbd5ed}.editorial-details b{font-size:17px;color:white}.cream-btn{border:0;background:var(--cream);color:var(--ink);height:52px;border-radius:15px;padding:0 19px;display:flex;align-items:center;gap:22px;font-weight:800}.cream-btn b{font-size:20px}.editorial-art{position:relative;overflow:hidden;min-height:560px;background:linear-gradient(145deg,rgba(112,100,255,.28),rgba(12,22,58,.2))}.moon{position:absolute;width:390px;height:390px;border-radius:50%;background:#f4ecd7;left:50%;top:50%;transform:translate(-50%,-49%);box-shadow:0 0 70px rgba(255,246,215,.22)}.featured-book{position:absolute;width:245px;height:380px;left:50%;top:50%;transform:translate(-50%,-48%) rotate(7deg);background:#142348;color:white;border-radius:7px 25px 25px 7px;padding:36px 29px;display:flex;flex-direction:column;box-shadow:-24px 35px 55px rgba(0,0,0,.38);z-index:3}.featured-book::after{content:"";position:absolute;right:9px;top:0;bottom:0;width:3px;background:#3c568d}.featured-book small{font-size:8px;letter-spacing:.18em;color:#89e7de}.featured-book strong{font-size:31px;line-height:1.4;margin-top:70px}.featured-book span{font-size:7px;letter-spacing:.12em;margin-top:auto;color:#a7b6d8}.quote-card{position:absolute;z-index:4;left:24px;bottom:27px;background:rgba(255,255,255,.92);color:var(--ink);border-radius:16px;padding:14px 17px;font-size:10px;box-shadow:0 16px 34px rgba(0,0,0,.2)}.star{position:absolute;color:var(--lime);z-index:2}.s1{font-size:38px;right:60px;top:80px}.s2{font-size:28px;left:70px;top:120px}.s3{font-size:22px;right:80px;bottom:90px}
+.about-section{padding:110px 0}.about-grid{display:grid;grid-template-columns:.7fr 1.3fr;gap:70px;align-items:center}.about-copy h2{font-size:clamp(39px,4vw,58px);line-height:1.22;letter-spacing:-2.5px;margin:8px 0 22px}.about-copy p{color:var(--muted);max-width:460px}.text-link{display:inline-flex;gap:11px;align-items:center;font-size:13px;font-weight:900;color:var(--purple);margin-top:13px}.benefits-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:15px}.benefits-grid article{position:relative;background:white;border:1px solid var(--line);border-radius:27px;padding:27px;min-height:220px;transition:.25s}.benefits-grid article:hover{transform:translateY(-6px);box-shadow:0 20px 45px rgba(33,30,71,.08)}.benefit-num{position:absolute;left:22px;top:18px;color:#aaa8b5;font-size:10px}.benefit-icon{width:46px;height:46px;border-radius:15px;display:grid;place-items:center;background:#e9e4ff;color:var(--purple);font-size:20px}.benefits-grid article:nth-child(2) .benefit-icon{background:#fff0e9;color:var(--coral)}.benefits-grid article:nth-child(3) .benefit-icon{background:#ecfad5;color:#658f13}.benefits-grid article:nth-child(4) .benefit-icon{background:#dff7f4;color:#268d83}.benefits-grid h3{margin:24px 0 7px}.benefits-grid p{color:var(--muted);font-size:12px;margin:0}
+.reviews-section{padding:105px 0;background:var(--ink);color:white}.reviews-grid{display:grid;grid-template-columns:.65fr 1.35fr;gap:55px;align-items:center}.reviews-intro h2{font-size:clamp(43px,5vw,66px);line-height:1.16;margin:8px 0 26px;letter-spacing:-2.5px}.big-rating{display:flex;align-items:end;gap:8px}.big-rating b{font-size:55px;line-height:1}.big-rating span{color:#b8b5c9;font-size:11px;margin-bottom:6px}.stars{color:#f6b94e;letter-spacing:2px;font-size:12px}.reviews-cards{display:grid;grid-template-columns:repeat(2,1fr);gap:16px}.reviews-cards article{background:#24243e;border:1px solid rgba(255,255,255,.08);border-radius:29px;padding:29px;min-height:310px;display:flex;flex-direction:column}.review-top{display:flex;justify-content:space-between;align-items:center}.review-top>span{font-family:Georgia,serif;font-size:70px;line-height:.6;color:var(--lime)}.reviews-cards p{font-size:15px;color:#e3e1ec;margin:37px 0 auto}.reviewer{border-top:1px solid rgba(255,255,255,.1);padding-top:18px;display:flex;flex-direction:column}.reviewer small{color:#9693aa;font-size:10px;margin-top:3px}
+.newsletter-section{padding:100px 0}.newsletter-card{background:var(--lime);border-radius:35px;min-height:250px;padding:45px 48px;display:grid;grid-template-columns:auto 1fr 1fr;align-items:center;gap:34px;position:relative;overflow:hidden}.newsletter-card::after{content:"";position:absolute;width:230px;height:230px;border-radius:50%;border:45px solid rgba(21,21,43,.08);left:-90px;bottom:-120px}.newsletter-mark{width:84px;height:84px;border-radius:25px;background:var(--ink);color:white;display:grid;place-items:center;font-size:35px;font-weight:900;box-shadow:0 18px 35px rgba(21,21,43,.2)}.newsletter-card h2{font-size:31px;line-height:1.3;margin:3px 0 5px}.newsletter-card p{margin:0;font-size:12px;color:#53533d}.newsletter-card form{height:58px;background:white;border-radius:16px;padding:6px;display:flex;position:relative;z-index:2}.newsletter-card input{flex:1;border:0;outline:0;background:transparent;padding:0 13px;min-width:0}.newsletter-card button{border:0;background:var(--ink);color:white;border-radius:12px;padding:0 20px;font-weight:800}
+.site-footer{background:#111124;color:#d5d2df;padding:78px 0 25px}.footer-main{display:grid;grid-template-columns:1.5fr repeat(3,1fr);gap:60px;padding-bottom:60px}.dark-brand .brand-copy b{color:white}.dark-brand .brand-copy small{color:#88859b}.footer-brand p{color:#9290a3;font-size:12px;max-width:310px;margin:20px 0}.socials{display:flex;gap:8px}.socials a{width:35px;height:35px;border-radius:50%;border:1px solid rgba(255,255,255,.15);display:grid;place-items:center;font-size:10px}.footer-main h3{color:white;font-size:13px;margin:6px 0 19px}.footer-main>div:not(.footer-brand){display:flex;flex-direction:column;gap:11px}.footer-main>div:not(.footer-brand) a,.footer-main>div:not(.footer-brand) span{color:#9693a8;font-size:11px}.footer-bottom{border-top:1px solid rgba(255,255,255,.09);padding-top:24px;display:flex;justify-content:space-between;color:#777488;font-size:10px}
+.overlay{position:fixed;inset:0;background:rgba(10,10,25,.48);backdrop-filter:blur(3px);opacity:0;visibility:hidden;z-index:70;transition:.25s}.overlay.show{opacity:1;visibility:visible}.cart-drawer{position:fixed;top:0;left:0;width:min(440px,100%);height:100vh;background:var(--cream);z-index:80;transform:translateX(-105%);transition:.35s cubic-bezier(.2,.7,.2,1);display:flex;flex-direction:column;padding:24px}.cart-drawer.open{transform:none}.drawer-header{display:flex;justify-content:space-between;align-items:center;border-bottom:1px solid var(--line);padding-bottom:18px}.drawer-header small{color:var(--purple);font-weight:800}.drawer-header h2{margin:0}.drawer-header button,.search-close{width:40px;height:40px;border:0;border-radius:50%;background:#ece8df;font-size:24px}.cart-items{flex:1;overflow:auto;padding:18px 0}.cart-item{display:grid;grid-template-columns:64px 1fr auto;align-items:center;gap:12px;padding:12px 0;border-bottom:1px solid var(--line)}.cart-thumb{width:58px;height:78px;border-radius:4px 10px 10px 4px;padding:8px;font-size:8px;font-weight:900;display:flex;align-items:center}.cart-item h4{margin:0;font-size:13px}.cart-item small{color:var(--muted);font-size:10px}.cart-item>button{border:0;background:transparent;font-size:20px}.cart-empty{flex:1;display:flex;flex-direction:column;align-items:center;justify-content:center;color:var(--muted)}.cart-empty span{font-size:50px}.cart-empty b{color:var(--ink);margin-top:8px}.cart-empty small{margin-top:3px}.cart-footer{border-top:1px solid var(--line);padding-top:18px}.cart-footer>div{display:flex;justify-content:space-between;margin-bottom:14px}.cart-footer button{width:100%;height:53px;border:0;border-radius:15px;background:var(--purple);color:white;font-weight:900}.search-modal{position:fixed;inset:0;background:var(--ink);z-index:90;display:grid;place-items:center;opacity:0;visibility:hidden;transition:.25s}.search-modal.open{opacity:1;visibility:visible}.search-close{position:absolute;top:25px;left:25px;background:#25253e;color:white}.modal-content{width:min(760px,calc(100% - 40px));text-align:center;color:white}.modal-content h2{font-size:clamp(46px,7vw,82px);line-height:1.12;margin:7px 0 35px}.modal-content form{height:68px;background:white;border-radius:18px;padding:7px;display:flex}.modal-content input{flex:1;border:0;outline:0;padding:0 18px;background:transparent}.modal-content button{border:0;border-radius:13px;background:var(--lime);padding:0 29px;font-weight:900}.toast{position:fixed;right:50%;bottom:28px;transform:translate(50%,25px);background:var(--ink);color:white;border-radius:999px;padding:11px 20px;font-size:12px;z-index:100;opacity:0;visibility:hidden;transition:.25s}.toast.show{opacity:1;visibility:visible;transform:translate(50%,0)}
+@media(max-width:1100px){.main-nav{display:none;position:absolute;top:75px;right:24px;left:24px;border-radius:20px;flex-direction:column;align-items:stretch;padding:10px;background:white;box-shadow:var(--shadow)}.main-nav.open{display:flex}.main-nav a{text-align:center}.menu-toggle{display:grid}.user-btn{display:none}.hero-grid{grid-template-columns:1fr 1fr;gap:35px}.hero h1{font-size:62px}.hero-showcase{min-height:530px}.hero-book-front{right:65px}.hero-book-back{left:45px}.category-grid{grid-template-columns:repeat(3,1fr)}.books-grid{grid-template-columns:repeat(3,1fr)}.editorial-copy{padding:55px 40px}.about-grid{grid-template-columns:1fr}.footer-main{grid-template-columns:1.2fr repeat(3,1fr);gap:30px}.newsletter-card{grid-template-columns:auto 1fr}.newsletter-card form{grid-column:1/-1}}
+@media(max-width:800px){.container{width:min(100% - 30px,1240px)}.topbar-links{display:none}.topbar-inner{justify-content:center}.brand-copy small{display:none}.header-inner{height:72px}.cart-pill>span:not(.cart-icon){display:none}.cart-pill{padding:0 8px}.hero{padding-top:30px;min-height:auto}.hero-grid{grid-template-columns:1fr}.hero-copy{padding:25px 0 8px}.hero h1{font-size:clamp(50px,15vw,76px)}.hero-showcase{min-height:540px}.trust-row{justify-content:flex-start;overflow:auto;white-space:nowrap;padding:0 10px}.split-head{grid-template-columns:1fr}.split-head p{max-width:550px}.category-grid{grid-template-columns:repeat(2,1fr)}.books-head{display:block}.filter-chips{margin-top:22px}.books-grid{grid-template-columns:repeat(2,1fr)}.editorial-card{grid-template-columns:1fr}.editorial-copy{padding:48px 32px}.editorial-art{min-height:480px}.about-grid{gap:35px}.reviews-grid{grid-template-columns:1fr}.newsletter-card{grid-template-columns:1fr;text-align:center}.newsletter-mark{margin:auto}.footer-main{grid-template-columns:repeat(2,1fr)}.footer-brand{grid-column:1/-1}}
+@media(max-width:520px){.topbar{font-size:10px}.round-btn{display:none}.hero h1{letter-spacing:-3px}.hero-search{height:auto;padding:7px}.hero-search input{height:48px}.hero-search button{padding:0 15px}.hero-showcase{min-height:470px;border-radius:34px}.hero-book{width:185px;height:286px;padding:27px 22px}.hero-book strong{font-size:24px;margin-top:35px}.hero-book-front{right:53px;top:93px}.hero-book-back{left:40px;top:125px}.floating-rating{left:13px;top:18px}.floating-price{right:15px;bottom:64px}.showcase-label{right:20px}.category-section,.books-section,.editorial-section,.about-section,.reviews-section,.newsletter-section{padding:75px 0}.category-grid{gap:10px}.category-card{min-height:165px;padding:18px}.books-grid{grid-template-columns:1fr 1fr;gap:9px}.book-card{border-radius:20px;padding:8px}.book-cover-wrap{border-radius:15px}.book-cover{width:72%;padding:16px 12px}.book-cover strong{font-size:15px;margin-top:18px}.book-info h3{font-size:13px}.book-author{font-size:9px}.rating{display:none}.price strong{font-size:10px}.add-cart{width:34px;height:34px;border-radius:10px}.editorial-copy h2{font-size:45px}.featured-book{width:210px;height:330px}.benefits-grid{grid-template-columns:1fr}.reviews-cards{grid-template-columns:1fr}.newsletter-card{padding:35px 20px}.newsletter-card form{height:auto;flex-direction:column;background:transparent}.newsletter-card input,.newsletter-card button{height:50px;border-radius:13px}.newsletter-card input{background:white}.footer-main{grid-template-columns:1fr}.footer-brand{grid-column:auto}.footer-bottom{flex-direction:column;gap:5px;text-align:center}.modal-content form{height:auto;flex-direction:column;background:transparent;gap:8px}.modal-content input,.modal-content button{height:54px;border-radius:13px}.modal-content input{background:white}.modal-content h2{font-size:48px}}
+
+</style>
+</head>
+<body>
+  <div class="topbar">
+    <div class="container topbar-inner">
+      <p>ارسال رایگان برای سفارش‌های بالای <span>۹۰۰ هزار تومان</span></p>
+      <div class="topbar-links"><a href="#about">راهنمای خرید</a><a href="#about">پیگیری سفارش</a><a href="#about">پشتیبانی</a></div>
+    </div>
+  </div>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="#home" aria-label="کتابینو">
+        <span class="brand-symbol" aria-hidden="true"><i></i><i></i><i></i></span>
+        <span class="brand-copy"><b>کتابینو</b><small>BOOKS & STORIES</small></span>
+      </a>
+
+      <nav class="main-nav" id="mainNav" aria-label="منوی اصلی">
+        <a class="active" href="#home">خانه</a>
+        <a href="#books">فروشگاه</a>
+        <a href="#categories">دسته‌بندی‌ها</a>
+        <a href="#featured">کتاب هفته</a>
+        <a href="#about">درباره ما</a>
+      </nav>
+
+      <div class="header-actions">
+        <button class="round-btn" id="openSearch" type="button" aria-label="جست‌وجو">
+          <svg viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"></circle><path d="m20 20-4-4"></path></svg>
+        </button>
+        <button class="round-btn user-btn" type="button" aria-label="حساب کاربری">
+          <svg viewBox="0 0 24 24"><circle cx="12" cy="8" r="4"></circle><path d="M4 21a8 8 0 0 1 16 0"></path></svg>
+        </button>
+        <button class="cart-pill" id="openCart" type="button" aria-label="سبد خرید">
+          <span>سبد خرید</span>
+          <span class="cart-icon"><svg viewBox="0 0 24 24"><path d="M3 4h2l2.2 10.2a2 2 0 0 0 2 1.6h7.7a2 2 0 0 0 2-1.6L20 7H6"></path><circle cx="10" cy="20" r="1"></circle><circle cx="17" cy="20" r="1"></circle></svg></span>
+          <b id="cartCount">۰</b>
+        </button>
+        <button class="menu-toggle" id="menuToggle" type="button" aria-label="بازکردن منو"><span></span><span></span><span></span></button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero" id="home">
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <div class="hero-kicker"><span>انتخاب سردبیر</span><b>نسخه تازه فروشگاه کتابینو</b></div>
+          <h1>هر کتاب، آغاز یک<br><em>جهان تازه</em> است.</h1>
+          <p>کتاب‌های ماندگار، ترجمه‌های معتبر و تازه‌ترین عنوان‌ها را در یک فروشگاه سریع و خوش‌ساخت پیدا کن.</p>
+          <form class="hero-search" id="heroSearchForm">
+            <svg viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"></circle><path d="m20 20-4-4"></path></svg>
+            <input id="heroSearchInput" type="search" placeholder="نام کتاب، نویسنده یا دسته‌بندی..." autocomplete="off">
+            <button type="submit">جست‌وجو</button>
+          </form>
+          <div class="hero-meta">
+            <div class="avatar-stack" aria-hidden="true"><span>م</span><span>س</span><span>ع</span><span>+</span></div>
+            <p><b>بیش از ۱۲ هزار کتاب‌خوان</b><br>هر ماه از کتابینو خرید می‌کنند.</p>
+          </div>
+        </div>
+
+        <div class="hero-showcase" aria-label="کتاب‌های منتخب">
+          <div class="showcase-label"><span>۰۱</span><b>منتخب این ماه</b></div>
+          <div class="showcase-orbit orbit-one"></div>
+          <div class="showcase-orbit orbit-two"></div>
+          <div class="hero-book hero-book-back"><small>STORIES OF US</small><strong>قصه‌های<br>ناتمام</strong><span>رمان معاصر</span><i class="cover-line"></i></div>
+          <div class="hero-book hero-book-front"><small>THE ART OF LIVING</small><strong>هنر<br>زندگی کردن</strong><span>توسعه فردی</span><i class="cover-star">✦</i></div>
+          <div class="floating-card floating-rating"><b>۴.۹</b><span>★★★★★</span><small>از ۲۸۶ نظر</small></div>
+          <div class="floating-card floating-price"><small>شروع قیمت از</small><b>۲۸۵٬۰۰۰</b><span>تومان</span></div>
+          <div class="floating-buy"><b>←</b><span>ورق بزن و کشف کن</span></div>
+        </div>
+      </div>
+
+      <div class="container trust-row">
+        <span>تضمین اصالت کتاب</span><i></i><span>بسته‌بندی ایمن</span><i></i><span>ارسال سریع</span><i></i><span>پشتیبانی واقعی</span>
+      </div>
+    </section>
+
+    <section class="category-section" id="categories">
+      <div class="container">
+        <div class="section-head split-head">
+          <div><span class="overline">کشف بر اساس علاقه</span><h2>از کدام دنیا شروع می‌کنی؟</h2></div>
+          <p>از داستان‌های پرکشش تا کتاب‌های رشد فردی؛ دسته‌بندی مورد علاقه‌ات را انتخاب کن.</p>
+        </div>
+        <div class="category-grid" id="categoryGrid"></div>
+      </div>
+    </section>
+
+    <section class="books-section" id="books">
+      <div class="container">
+        <div class="section-head books-head">
+          <div><span class="overline">پیشنهادهای محبوب</span><h2>پرفروش‌های این روزها</h2></div>
+          <div class="filter-chips" id="filterChips">
+            <button class="active" type="button" data-filter="همه">همه</button>
+            <button type="button" data-filter="رمان">رمان</button>
+            <button type="button" data-filter="روان‌شناسی">روان‌شناسی</button>
+            <button type="button" data-filter="توسعه فردی">توسعه فردی</button>
+          </div>
+        </div>
+        <div class="books-grid" id="booksGrid"></div>
+        <div class="empty-state" id="emptyState" hidden>کتابی با این مشخصات پیدا نشد.</div>
+        <div class="center-action"><a class="outline-link" href="#books">مشاهده همه کتاب‌ها <span>←</span></a></div>
+      </div>
+    </section>
+
+    <section class="editorial-section" id="featured">
+      <div class="container editorial-card">
+        <div class="editorial-copy">
+          <span class="overline light">کتاب هفته</span>
+          <h2>گاهی یک انتخاب، مسیر زندگی را عوض می‌کند.</h2>
+          <p>«کتابخانه نیمه‌شب» داستان انتخاب‌های نکرده، فرصت‌های از دست‌رفته و معنای واقعی زیستن است.</p>
+          <div class="editorial-details"><span>نویسنده<br><b>مت هیگ</b></span><span>امتیاز<br><b>۴.۷ از ۵</b></span><span>قیمت<br><b>۳۷۵ هزار</b></span></div>
+          <button class="cream-btn" type="button" data-featured-add="4">افزودن به سبد خرید <b>+</b></button>
+        </div>
+        <div class="editorial-art" aria-hidden="true">
+          <div class="moon"></div><span class="star s1">✦</span><span class="star s2">✦</span><span class="star s3">✦</span>
+          <div class="featured-book"><small>THE MIDNIGHT LIBRARY</small><strong>کتابخانه<br>نیمه‌شب</strong><span>MATT HAIG</span></div>
+          <div class="quote-card">«بین مرگ و زندگی، یک کتابخانه وجود دارد...»</div>
+        </div>
+      </div>
+    </section>
+
+    <section class="about-section" id="about">
+      <div class="container about-grid">
+        <div class="about-copy">
+          <span class="overline">چرا کتابینو؟</span>
+          <h2>خرید کتاب باید به‌اندازه خواندنش لذت‌بخش باشد.</h2>
+          <p>ما تجربه خرید را ساده، مطمئن و خوشایند کرده‌ایم؛ از انتخاب کتاب تا لحظه‌ای که بسته به دستت می‌رسد.</p>
+          <a class="text-link" href="#books">شروع خرید <span>←</span></a>
+        </div>
+        <div class="benefits-grid">
+          <article><span class="benefit-num">۰۱</span><div class="benefit-icon">✓</div><h3>نسخه‌های معتبر</h3><p>تأمین مستقیم از ناشران و پخش‌کنندگان رسمی.</p></article>
+          <article><span class="benefit-num">۰۲</span><div class="benefit-icon">↗</div><h3>ارسال سریع</h3><p>بسته‌بندی ایمن و تحویل سریع در سراسر کشور.</p></article>
+          <article><span class="benefit-num">۰۳</span><div class="benefit-icon">◌</div><h3>پشتیبانی پاسخ‌گو</h3><p>همراهی قبل و بعد از خرید، بدون پاسخ‌های ماشینی.</p></article>
+          <article><span class="benefit-num">۰۴</span><div class="benefit-icon">⌁</div><h3>پرداخت امن</h3><p>خرید از درگاه معتبر با حفظ کامل اطلاعات پرداخت.</p></article>
+        </div>
+      </div>
+    </section>
+
+    <section class="reviews-section">
+      <div class="container reviews-grid">
+        <div class="reviews-intro">
+          <span class="overline light">تجربه خریداران</span>
+          <h2>کسانی که با ما کتاب خوانده‌اند.</h2>
+          <div class="big-rating"><b>۴.۹</b><span>میانگین امتیاز<br>از ۱٬۸۴۰ خرید</span></div>
+        </div>
+        <div class="reviews-cards">
+          <article><div class="review-top"><div class="stars">★★★★★</div><span>“</span></div><p>بسته‌بندی خیلی تمیز بود و کتاب‌ها زودتر از زمانی که فکر می‌کردم رسیدند. طراحی سایت هم انتخاب کتاب را واقعاً راحت کرده.</p><div class="reviewer"><b>مریم احمدی</b><small>خریدار ثابت کتابینو</small></div></article>
+          <article><div class="review-top"><div class="stars">★★★★★</div><span>“</span></div><p>تنوع کتاب‌ها خوب است و توضیحات هر کتاب دقیق و کاربردی نوشته شده. تجربه خرید حس یک فروشگاه حرفه‌ای را دارد.</p><div class="reviewer"><b>علی رضایی</b><small>خریدار کتاب‌های روان‌شناسی</small></div></article>
+        </div>
+      </div>
+    </section>
+
+    <section class="newsletter-section">
+      <div class="container newsletter-card">
+        <div class="newsletter-mark">ک</div>
+        <div><span class="overline">باشگاه کتاب‌خوان‌ها</span><h2>تازه‌های کتاب را از دست نده.</h2><p>معرفی کتاب، پیشنهادهای اختصاصی و تخفیف‌ها را دریافت کن.</p></div>
+        <form id="newsletterForm"><input type="email" required placeholder="ایمیل شما"><button type="submit">عضویت</button></form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-main">
+      <div class="footer-brand">
+        <a class="brand dark-brand" href="#home"><span class="brand-symbol"><i></i><i></i><i></i></span><span class="brand-copy"><b>کتابینو</b><small>BOOKS & STORIES</small></span></a>
+        <p>فروشگاه آنلاین کتاب برای کسانی که هنوز به قدرت کلمات و لذت ورق‌زدن باور دارند.</p>
+        <div class="socials"><a href="#">in</a><a href="#">tg</a><a href="#">ig</a></div>
+      </div>
+      <div><h3>فروشگاه</h3><a href="#books">پرفروش‌ها</a><a href="#categories">دسته‌بندی‌ها</a><a href="#featured">پیشنهاد هفته</a></div>
+      <div><h3>خدمات مشتریان</h3><a href="#about">راهنمای خرید</a><a href="#about">پیگیری سفارش</a><a href="#about">سؤالات متداول</a></div>
+      <div><h3>ارتباط با ما</h3><span>۰۲۱-۰۰۰۰۰۰۰۰</span><span>hello@ketabino.ir</span><span>هر روز، ۹ تا ۲۱</span></div>
+    </div>
+    <div class="container footer-bottom"><span>تمامی حقوق برای کتابینو محفوظ است.</span><span>طراحی برای دوستداران کتاب</span></div>
+  </footer>
+
+  <div class="overlay" id="overlay"></div>
+  <aside class="cart-drawer" id="cartDrawer" aria-label="سبد خرید">
+    <div class="drawer-header"><div><small>خرید شما</small><h2>سبد خرید</h2></div><button id="closeCart" type="button" aria-label="بستن">×</button></div>
+    <div class="cart-items" id="cartItems"></div>
+    <div class="cart-empty" id="cartEmpty"><span>⌑</span><b>سبد خرید خالی است</b><small>یک کتاب خوب به آن اضافه کن.</small></div>
+    <div class="cart-footer"><div><span>مبلغ کل</span><strong id="cartTotal">۰ تومان</strong></div><button id="checkoutButton" type="button">ادامه فرایند خرید</button></div>
+  </aside>
+
+  <div class="search-modal" id="searchModal" role="dialog" aria-modal="true" aria-label="جست‌وجوی کتاب">
+    <button class="search-close" id="closeSearch" type="button" aria-label="بستن">×</button>
+    <div class="modal-content"><span class="overline light">جست‌وجوی سریع</span><h2>دنبال چه کتابی می‌گردی؟</h2><form id="modalSearchForm"><input id="modalSearchInput" type="search" placeholder="نام کتاب یا نویسنده..."><button type="submit">جست‌وجو</button></form></div>
+  </div>
+  <div class="toast" id="toast"></div>
+  <script>
+const books = [
+  { id:1,title:"انسان در جست‌وجوی معنا",author:"ویکتور فرانکل",category:"روان‌شناسی",price:345000,oldPrice:385000,discount:10,rating:4.9,bg:"#fff7e9",cover:"#f06d48",accent:"#ffd866",color:"#fff",en:"VIKTOR FRANKL" },
+  { id:2,title:"ملت عشق",author:"الیف شافاک",category:"رمان",price:398000,oldPrice:null,discount:null,rating:4.8,bg:"#f4e8ff",cover:"#6757df",accent:"#f3b5d1",color:"#fff",en:"ELIF SHAFAK" },
+  { id:3,title:"عادت‌های اتمی",author:"جیمز کلیر",category:"توسعه فردی",price:425000,oldPrice:470000,discount:9,rating:4.9,bg:"#eef7df",cover:"#d9ff65",accent:"#17172d",color:"#17172d",en:"JAMES CLEAR" },
+  { id:4,title:"کتابخانه نیمه‌شب",author:"مت هیگ",category:"رمان",price:375000,oldPrice:null,discount:null,rating:4.7,bg:"#e2ebff",cover:"#18376f",accent:"#89e7de",color:"#fff",en:"MATT HAIG" },
+  { id:5,title:"بیگانه",author:"آلبر کامو",category:"رمان",price:285000,oldPrice:310000,discount:8,rating:4.6,bg:"#f0efeb",cover:"#20202e",accent:"#ff6b4a",color:"#fff",en:"ALBERT CAMUS" },
+  { id:6,title:"هنر ظریف بی‌خیالی",author:"مارک منسن",category:"توسعه فردی",price:355000,oldPrice:null,discount:null,rating:4.5,bg:"#fff0eb",cover:"#ff6b4a",accent:"#17172d",color:"#fff",en:"MARK MANSON" },
+  { id:7,title:"چهار اثر از فلورانس",author:"فلورانس اسکاول شین",category:"روان‌شناسی",price:315000,oldPrice:350000,discount:10,rating:4.6,bg:"#fff0f6",cover:"#d7a8bd",accent:"#612d49",color:"#3d2432",en:"F. SCOVEL SHINN" },
+  { id:8,title:"کیمیاگر",author:"پائولو کوئیلو",category:"رمان",price:298000,oldPrice:null,discount:null,rating:4.8,bg:"#fff4d8",cover:"#e6b54d",accent:"#785211",color:"#3f2b0c",en:"PAULO COELHO" }
+];
+const categories=[
+ {name:"رمان",label:"رمان و داستان",icon:"ر",count:1260,color:"#f6b0ca"},
+ {name:"روان‌شناسی",label:"روان‌شناسی",icon:"ذ",count:780,color:"#89e7de"},
+ {name:"توسعه فردی",label:"توسعه فردی",icon:"↗",count:640,color:"#d8ff65"},
+ {name:"تاریخی",label:"تاریخ و جامعه",icon:"⌛",count:340,color:"#ffd08b"},
+ {name:"علمی",label:"علم و فناوری",icon:"✦",count:420,color:"#b7b0ff"},
+ {name:"کودک",label:"کودک و نوجوان",icon:"☺",count:560,color:"#ff9c85"}
+];
+function readSavedCart(){try{return JSON.parse(localStorage.getItem("ketabino-cart")||"[]")}catch(e){return []}}
+function writeSavedCart(value){try{localStorage.setItem("ketabino-cart",JSON.stringify(value))}catch(e){}}
+let cart=readSavedCart(),currentFilter="همه",currentSearch="";
+const $=s=>document.querySelector(s),$$=s=>document.querySelectorAll(s),formatPrice=n=>new Intl.NumberFormat("fa-IR").format(n)+" تومان";
+const booksGrid=$("#booksGrid"),categoryGrid=$("#categoryGrid"),cartCount=$("#cartCount"),cartItems=$("#cartItems"),cartTotal=$("#cartTotal"),cartEmpty=$("#cartEmpty"),cartDrawer=$("#cartDrawer"),overlay=$("#overlay"),toast=$("#toast"),searchModal=$("#searchModal");
+function renderCategories(){categoryGrid.innerHTML=categories.map(item=>`<article class="category-card" data-category="${item.name}" style="--cat-color:${item.color}"><div class="category-top"><div class="category-icon">${item.icon}</div><div class="category-arrow">←</div></div><h3>${item.label}</h3><span>${new Intl.NumberFormat("fa-IR").format(item.count)} عنوان</span></article>`).join("");$$('.category-card').forEach(card=>card.addEventListener('click',()=>{currentFilter=card.dataset.category;currentSearch="";updateFilterButtons();renderBooks();$("#books").scrollIntoView({behavior:"smooth"})}))}
+function renderBooks(){const q=currentSearch.trim().toLowerCase(),visible=books.filter(b=>(currentFilter==="همه"||b.category===currentFilter)&&(!q||`${b.title} ${b.author} ${b.category}`.toLowerCase().includes(q)));booksGrid.innerHTML=visible.map(b=>`<article class="book-card"><div class="book-cover-wrap" style="--cover-soft:${b.bg};--cover-accent:${b.accent}">${b.discount?`<span class="discount-badge">${b.discount}٪ تخفیف</span>`:""}<button class="favorite-btn" aria-label="علاقه‌مندی">♡</button><div class="book-cover" style="--cover-bg:${b.cover};--cover-color:${b.color};--cover-accent:${b.accent}"><div class="cover-deco"></div><small>${b.en}</small><strong>${b.title}</strong><em>${b.category}</em></div></div><div class="book-info"><h3 title="${b.title}">${b.title}</h3><p class="book-author">${b.author}</p><div class="book-meta"><div class="rating">★★★★★ ${b.rating.toLocaleString("fa-IR")}</div><span>${b.category}</span></div><div class="price-row"><div class="price">${b.oldPrice?`<del>${formatPrice(b.oldPrice)}</del>`:""}<strong>${formatPrice(b.price)}</strong></div><button class="add-cart" data-id="${b.id}" aria-label="افزودن به سبد">+</button></div></div></article>`).join("");$("#emptyState").hidden=visible.length!==0;$$('.add-cart').forEach(btn=>btn.addEventListener('click',()=>addToCart(Number(btn.dataset.id))));$$('.favorite-btn').forEach(btn=>btn.addEventListener('click',()=>{btn.classList.toggle('active');btn.textContent=btn.classList.contains('active')?'♥':'♡'}))}
+function addToCart(id){const item=cart.find(x=>x.id===id);item?item.qty++:cart.push({id,qty:1});saveCart();showToast("کتاب به سبد خرید اضافه شد")}
+function removeFromCart(id){cart=cart.filter(x=>x.id!==id);saveCart()}
+function saveCart(){writeSavedCart(cart);renderCart()}
+function renderCart(){const totalQty=cart.reduce((s,i)=>s+i.qty,0);cartCount.textContent=totalQty.toLocaleString("fa-IR");const details=cart.map(i=>({...books.find(b=>b.id===i.id),qty:i.qty}));cartItems.innerHTML=details.map(i=>`<div class="cart-item"><div class="cart-thumb" style="background:${i.cover};color:${i.color}">${i.title}</div><div><h4>${i.title}</h4><small>${i.qty.toLocaleString("fa-IR")} × ${formatPrice(i.price)}</small></div><button data-remove="${i.id}">×</button></div>`).join("");cartTotal.textContent=formatPrice(details.reduce((s,i)=>s+i.price*i.qty,0));cartEmpty.style.display=details.length?"none":"flex";cartItems.style.display=details.length?"block":"none";$$('[data-remove]').forEach(btn=>btn.addEventListener('click',()=>removeFromCart(Number(btn.dataset.remove))))}
+function openDrawer(){cartDrawer.classList.add('open');overlay.classList.add('show');document.body.classList.add('locked')}function closeDrawer(){cartDrawer.classList.remove('open');overlay.classList.remove('show');document.body.classList.remove('locked')}function openSearch(){searchModal.classList.add('open');document.body.classList.add('locked');setTimeout(()=>$("#modalSearchInput").focus(),120)}function closeSearch(){searchModal.classList.remove('open');document.body.classList.remove('locked')}function showToast(m){toast.textContent=m;toast.classList.add('show');clearTimeout(window.toastTimer);window.toastTimer=setTimeout(()=>toast.classList.remove('show'),2200)}function updateFilterButtons(){$$('#filterChips button').forEach(btn=>btn.classList.toggle('active',btn.dataset.filter===currentFilter))}function runSearch(v){currentSearch=v;currentFilter="همه";updateFilterButtons();renderBooks();closeSearch();$("#books").scrollIntoView({behavior:"smooth"})}
+renderCategories();renderBooks();renderCart();
+$("#filterChips").addEventListener('click',e=>{if(!e.target.matches('button'))return;currentFilter=e.target.dataset.filter;currentSearch="";updateFilterButtons();renderBooks()});$("#openCart").addEventListener('click',openDrawer);$("#closeCart").addEventListener('click',closeDrawer);overlay.addEventListener('click',closeDrawer);$("#openSearch").addEventListener('click',openSearch);$("#closeSearch").addEventListener('click',closeSearch);$("#heroSearchForm").addEventListener('submit',e=>{e.preventDefault();runSearch($("#heroSearchInput").value)});$("#modalSearchForm").addEventListener('submit',e=>{e.preventDefault();runSearch($("#modalSearchInput").value)});$("#newsletterForm").addEventListener('submit',e=>{e.preventDefault();e.currentTarget.reset();showToast("عضویت شما ثبت شد")});$("#checkoutButton").addEventListener('click',()=>cart.length?showToast("در نسخه نمایشی، پرداخت غیرفعال است"):showToast("سبد خرید شما خالی است"));$("#menuToggle").addEventListener('click',()=>$("#mainNav").classList.toggle('open'));$$('#mainNav a').forEach(a=>a.addEventListener('click',()=>$("#mainNav").classList.remove('open')));$$('[data-featured-add]').forEach(btn=>btn.addEventListener('click',()=>addToCart(Number(btn.dataset.featuredAdd))));document.addEventListener('keydown',e=>{if(e.key==='Escape'){closeDrawer();closeSearch()}});
+
+</script>
+</body>
+</html>
